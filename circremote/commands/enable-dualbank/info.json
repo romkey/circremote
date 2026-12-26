@@ -1,0 +1,14 @@
+{
+  "description": "Prepare an ESP32-family device for dualbank (OTA firmware updates) by reformatting CIRCUITPY so it no longer uses the second firmware partition\nERASES ALL FILES, including settings.toml, and restarts the device\nusage: circremote DEVICE enable-dualbank yes # yes -> erase and reformat, anything else -> only report status",
+  "variables": [
+    {
+      "name": "erase",
+      "required": false,
+      "description": "yes to erase and reformat, anything else to only report status",
+      "default": "no"
+    }
+  ],
+  "tested": false,
+  "warn_offline": true,
+  "default_commandline": "erase"
+}

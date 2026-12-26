@@ -132,6 +132,7 @@
 - `clean` - Clean unwanted files like ._file_, file~ and others from the device
 - `digital-read` - Read digital values from a pin
 - `digital-write` - Write digital values to a pin
+- `enable-dualbank` - Prepare an ESP32-family device for `dualbank` (OTA firmware updates) by reformatting the filesystem without extended storage. ⚠️ Erases all files, including `settings.toml` - cannot be undone. Requires the word `yes` as an argument; otherwise only reports the current status. Restarts the device, and WiFi/Web Workflow stay offline until `settings.toml` is restored.
 - `enable-webworkflow` - Configure CircuitPython Web Workflow and WiFi on ESP32 devices (⚠️ can make device go offline)
 - `erase-fs` - erase the filesystem - cannot be undone. Requires the  word `yes` as an argument. Restarts the device.
 - `gps-serial` - Read and display NMEA GPS data from a serial GPS device

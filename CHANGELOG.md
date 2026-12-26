@@ -12,6 +12,7 @@ New commands (all untested):
 - APDS9999
 - AS7343
 - ENS161
+- enable-dualbank
 - GP8403
 - MAX44009
 - OPT4048
